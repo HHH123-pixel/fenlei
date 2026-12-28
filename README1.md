@@ -147,44 +147,6 @@ python train.py
 
 项目最终保存和部署封装的模型为网格搜索调参后的随机森林模型。模型选择同时考虑交叉验证表现、稳定性、解释性和部署便利性。不同实验环节的结果和评估口径有所区别，请以对应代码单元的输出为准。
 
-## 8. 模型文件与 API
-
-项目代码会创建 `model_artifacts/` 目录，保存以下文件：
-
-```text
-model_artifacts/
-├── sleep_disorder_end2end.joblib   # 端到端模型流水线
-├── target_label_encoder.joblib     # 标签编码器
-├── meta.json                       # 模型版本、特征和评估信息
-└── app.py                          # FastAPI 服务代码
-```
-
-在模型文件生成后，可在项目根目录启动 API：
-
-```bash
-uvicorn model_artifacts.app:app --reload
-```
-
-默认服务地址：
-
-```text
-http://127.0.0.1:8000
-```
-
-接口说明：
-
-| 方法 | 路径 | 用途 |
-|---|---|---|
-| GET | `/health` | 检查服务是否正常 |
-| POST | `/predict` | 输入个人特征并返回预测类别 |
-
-可打开 FastAPI 自动生成的接口文档：
-
-```text
-http://127.0.0.1:8000/docs
-```
-
-`/predict` 请求体字段需要与 `PersonIn` 数据模型保持一致，包括 `Gender`、`Age`、`Occupation`、`Sleep_Duration`、`Quality_of_Sleep`、`Physical_Activity_Level`、`Stress_Level`、`BMI_Category`、`systolic_bp`、`diastolic_bp`、`Heart_Rate` 和 `Daily_Steps`。
 
 ## 9. 注意事项
 
