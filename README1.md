@@ -172,4 +172,4 @@ python train.py
 
 **项目类型：** 机器学习 / 监督学习 / 多分类  
 **应用主题：** 睡眠障碍类别预测  
-**用途：** 教学实践与机器学习流程演示
+https://hhh123-pixel.github.io/fenlei/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%88%86%E7%B1%BB%E9%A1%B9%E7%9B%AE%E6%95%99%E5%AD%A6%E7%89%88%E4%B8%8D%E5%90%AB%E6%B3%A8%E9%87%8A.html
